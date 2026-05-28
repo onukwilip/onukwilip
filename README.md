@@ -1,44 +1,37 @@
-# DevOps and Cloud Architect 😃
+# Platform Engineer | DevOps Engineer | Cloud Architect
 
-I’m a **DevOps and Cloud Engineer** experienced in **Google Cloud Platform (GCP), AWS, Azure Cloud, Azure DevOps** ☁️💻. 
+I'm a Kubernetes, Google Cloud, and Microsoft Azure certified DevOps, Platform, and Cloud Engineer.
 
-I **automate the provisioning of resources on the Cloud** using Infrastructure as Code (IaC) with **Terraform** 🤖. I **speed up the deployment of applications using CI/CD pipelines** with GitHub Actions and Azure DevOps ⚙️.
+I engineer platforms that don't just work when things are stable, but remain resilient under real-world pressure - heavy traffic, live migrations, abusive traffic incidents, and more. 
 
-I **inform teams concerning potential issues in applications before they reach the customers** via monitoring and alerting strategies using Prometheus, Grafana, and Loki 📊. 
+I've built systems handling millions of requests daily at 99.99%+ availability, executed live production migrations with zero downtime, and consistently reduced cloud costs without compromising reliability
 
-I follow security practices in the deployment of applications by adhering to OWASP Top 10, and **securing application credentials** using tools like Infisical, **Azure Key Vaults**, etc 🔐
+𝗛𝗲𝗿𝗲 𝗮𝗿𝗲 𝘀𝗼𝗺𝗲 𝗵𝗶𝗴𝗵𝗹𝗶𝗴𝗵𝘁𝘀 𝗳𝗿𝗼𝗺 𝗽𝗿𝗲𝘃𝗶𝗼𝘂𝘀 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀
 
-I also **ensure applications can handle high traffic and thousands of users with no problems** by deploying into Docker containers and **managing them on Kubernetes** 🐋🕸️
+[PLATFORM AND CLOUD ENGINEERING]
 
-I also scale applications/infrastructure across multiple regions/availability zones during traffic surges and creating load balancers to evenly distribute traffic across each service.
+- Successfully 𝗶𝗻𝗱𝗲𝘅𝗲𝗱 𝟱𝟬𝗸+ 𝗯𝗹𝗼𝗰𝗸𝘀/𝗵𝗼𝘂𝗿 (𝟳.𝟱𝗠+ 𝗘𝘁𝗵𝗲𝗿𝗲𝘂𝗺 𝘁𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻𝘀/𝗵𝗼𝘂𝗿) from blockchain RPC nodes into a CockroachDB cluster on GKE.
 
-# My Achievements
+- Architected a PostgreSQL cluster and microservices on GKE that 𝘀𝘂𝘀𝘁𝗮𝗶𝗻𝗲𝗱 𝟭𝟲𝟬𝗸+ 𝗿𝗲𝗾𝘂𝗲𝘀𝘁𝘀/𝗵𝗼𝘂𝗿 ( 𝗮𝗽𝗽𝗿𝗼𝘅. ~𝟯.𝟴𝗠+/𝗱𝗮𝘆) and 10k+ PostgreSQL transactions/hour 𝗮𝘁 𝗮 𝟵𝟵.𝟵𝟵% 𝘀𝘂𝗰𝗰𝗲𝘀𝘀 𝗿𝗮𝘁𝗲
 
-✅I eliminated the manual creation of resources on Azure Cloud for a Fintech platform by automating resource creation with Terraform.
+- 𝗔𝗰𝗵𝗶𝗲𝘃𝗲𝗱 𝗮𝗻 𝟴𝟬–𝟭𝟬𝟬% 𝗯𝗹𝗼𝗰𝗸 𝗿𝗮𝘁𝗲 𝗼𝗻 𝗮 𝘀𝗶𝗺𝘂𝗹𝗮𝘁𝗲𝗱 𝗗𝗗𝗼𝗦 𝗮𝘁𝘁𝗮𝗰𝗸 against GKE infrastructure using Cloudflare rate-limiting and GCP Firewall, while maintaining a 𝟭𝟬𝟬% 𝘀𝘂𝗰𝗰𝗲𝘀𝘀 𝗿𝗮𝘁𝗲 𝗼𝗻 𝗯𝗮𝘀𝗲𝗹𝗶𝗻𝗲 𝘂𝘀𝗲𝗿 𝘁𝗿𝗮𝗳𝗳𝗶𝗰
 
-I automated and sped up the deployment of each microservice application on Azure Function Apps, seeding and migration of the SQL databases using Azure DevOps CI/CD pipelines
+[FINOPS & CLOUD COST OPTIMIZATION]
 
-**Here's a case study explaining what I did in detail and it's result -** https://drive.google.com/file/d/1TD-ZP3M9aRIKnO-x2f_tG77EVW6US3FH/view?usp=sharing
+- 𝗥𝗲𝗱𝘂𝗰𝗲𝗱 𝗖𝗹𝗼𝘂𝗱 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 𝗘𝗴𝗿𝗲𝘀𝘀 𝗰𝗼𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 $𝟮,𝟱𝟬𝟬+/𝗺𝗼𝗻𝘁𝗵 𝘁𝗼 <$𝟭𝟬𝟬/𝗺𝗼𝗻𝘁𝗵 by co-locating a Bitcoin RPC full-node and its disks in the same region and zone as the indexers and CockroachDB cluster, eliminating cross-region data transfer during high-volume blockchain indexing
 
-✅I deployed a startup that scaled to over 23,000+ active users within months. 
+- 𝗥𝗲𝗱𝘂𝗰𝗲𝗱 𝗖𝗹𝗼𝘂𝗱 𝗟𝗼𝗴𝗴𝗶𝗻𝗴 𝗰𝗼𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 $𝟯𝟬𝟬/𝗱𝗮𝘆 𝘁𝗼 <$𝟭/𝗱𝗮𝘆 by scoping GKE logs to audit, system, and event logs only, and routing container logs to a self-hosted Loki instance instead
 
-I reduced Cloud costs from $900/month to $50/month by migrating the platform to DigitalOcean VM instance, deploying their applications on the VM using Coolify web server, configuring the DNS, reverse proxy and networking. 
+[DEVSECOPS & SECURITY]
 
-I set up custom Grafana dashboards to monitor app performance. Metrics were retrieved from Prometheus, and I created alert rules and notification channels to notify the team when potential issues were discovered.
+- Deployed 𝗙𝗮𝗹𝗰𝗼 𝗳𝗼𝗿 𝗿𝘂𝗻𝘁𝗶𝗺𝗲 𝘁𝗵𝗿𝗲𝗮𝘁 𝗱𝗲𝘁𝗲𝗰𝘁𝗶𝗼𝗻 in GKE — monitoring running containers for malicious activity and alerting the team via Slack
 
-**Here's the case study -** https://drive.google.com/file/d/1Z5pysnLeY3JpIZ6MPlS-mAKgA2EfrXr4/view?usp=drive_link
+- Set up a NetBird VPN with routing peers and VPC network routes, 𝗴𝗶𝘃𝗶𝗻𝗴 𝗿𝗲𝗺𝗼𝘁𝗲 𝘁𝗲𝗮𝗺 𝗺𝗲𝗺𝗯𝗲𝗿𝘀 𝗽𝗿𝗶𝘃𝗮𝘁𝗲, 𝘀𝗲𝗰𝘂𝗿𝗲 𝗮𝗰𝗰𝗲𝘀𝘀 𝘁𝗼 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝗹 𝗿𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀 (GKE, databases, etc) with 𝗻𝗼 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝗹 𝗿𝗲𝘀𝗼𝘂𝗿𝗰𝗲 𝗲𝘅𝗽𝗼𝘀𝗲𝗱 𝘁𝗼 𝘁𝗵𝗲 𝗽𝘂𝗯𝗹𝗶𝗰 𝗶𝗻𝘁𝗲𝗿𝗻𝗲𝘁
 
-✅I managed a complex microservice platform by deploying into Docker containers on Google Kubernetes Engine. 
 
-I reduced the need to manually redeploy updates on the cluster by creating CI/CD pipelines to auto-redeploy application updates by publishing the apps into Docker containers re-deploying them on the Kubernetes Cluster using GitHub Actions CI/CD pipelines.
-
-**Here's the case study -** https://prince-onuk.vercel.app/achievements?achievement=gc
-
-✅I ensured a crowd-funding platform could handle traffic surges easily by implementing auto-scaling and load balancing using Google Cloud Managed Instance Groups
-
-I reduced the need to manually create the resources on the Cloud and redeploy the applications by using GitHub Actions CI/CD pipelines and Terraform to automate the creation of the resources.
-
-**Here's the case study -** https://drive.google.com/file/d/18Kznai48jvzoiP1hTi6scqvtF9Wm-PfX/view?usp=drivesdk
+You can learn more about these projects, my thought processes, the challenges encountered, etc, from their case studies in my LinkedIn Experience and Projects section
+- [Projects Case Studies](https://www.linkedin.com/in/prince-onukwili-a82143233/details/projects/)
+- [Experience](https://www.linkedin.com/in/prince-onukwili-a82143233/details/experience/)
 
 # Connect with me
 - [GitHub](https://github.com/onukwilip)
