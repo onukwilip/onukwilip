@@ -18,9 +18,9 @@ I've built systems handling millions of requests daily at 99.99%+ availability, 
 
 [FINOPS & CLOUD COST OPTIMIZATION]
 
-- 𝗥𝗲𝗱𝘂𝗰𝗲𝗱 𝗖𝗹𝗼𝘂𝗱 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 𝗘𝗴𝗿𝗲𝘀𝘀 𝗰𝗼𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 $𝟮,𝟱𝟬𝟬+/𝗺𝗼𝗻𝘁𝗵 𝘁𝗼 <$𝟭𝟬𝟬/𝗺𝗼𝗻𝘁𝗵 by co-locating a Bitcoin RPC full-node and its disks in the same region and zone as the indexers and CockroachDB cluster, eliminating cross-region data transfer during high-volume blockchain indexing
+- 𝗥𝗲𝗱𝘂𝗰𝗲𝗱 𝗖𝗹𝗼𝘂𝗱 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 𝗘𝗴𝗿𝗲𝘀𝘀 𝗰𝗼𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 𝗨𝗦𝗗 𝟮,𝟱𝟬𝟬+/𝗺𝗼𝗻𝘁𝗵 𝘁𝗼 𝗹𝗲𝘀𝘀 𝘁𝗵𝗮𝗻 𝗨𝗦𝗗 𝟭𝟬𝟬/𝗺𝗼𝗻𝘁𝗵 by co-locating a Bitcoin RPC full-node and its disks in the same region and zone as the indexers and CockroachDB cluster, eliminating cross-region data transfer during high-volume blockchain indexing
 
-- 𝗥𝗲𝗱𝘂𝗰𝗲𝗱 𝗖𝗹𝗼𝘂𝗱 𝗟𝗼𝗴𝗴𝗶𝗻𝗴 𝗰𝗼𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 $𝟯𝟬𝟬/𝗱𝗮𝘆 𝘁𝗼 <$𝟭/𝗱𝗮𝘆 by scoping GKE logs to audit, system, and event logs only, and routing container logs to a self-hosted Loki instance instead
+- 𝗥𝗲𝗱𝘂𝗰𝗲𝗱 𝗖𝗹𝗼𝘂𝗱 𝗟𝗼𝗴𝗴𝗶𝗻𝗴 𝗰𝗼𝘀𝘁𝘀 𝗳𝗿𝗼𝗺 𝗨𝗦𝗗 𝟯𝟬𝟬/𝗱𝗮𝘆 𝘁𝗼 𝗹𝗲𝘀𝘀 𝘁𝗵𝗮𝗻 𝗨𝗦𝗗 𝟭/𝗱𝗮𝘆 by scoping GKE logs to audit, system, and event logs only, and routing container logs to a self-hosted Loki instance instead
 
 [DEVSECOPS & SECURITY]
 
