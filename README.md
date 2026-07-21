@@ -30,7 +30,7 @@ I've built systems handling millions of requests daily at 99.99%+ availability, 
 
 [SITE RELIABILITY ENGINEERING (SRE)]
 
-  • 𝗖𝗿𝗲𝗮𝘁𝗲𝗱 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 𝗟𝗲𝘃𝗲𝗹 𝗢𝗯𝗷𝗲𝗰𝘁𝗶𝘃𝗲𝘀 (𝗦𝗟𝗢𝘀) 𝗮𝗻𝗱 𝗘𝗿𝗿𝗼𝗿 𝗕𝘂𝗱𝗴𝗲𝘁 𝗳𝗼𝗿 𝗰𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀 (𝟵𝟵.𝟱% 𝗮𝘃𝗮𝗶𝗹𝗮𝗯𝗶𝗹𝗶𝘁𝘆 𝗮𝗻𝗱 𝗹𝗮𝘁𝗲𝗻𝗰𝘆). Monitored their SLIs using Prometheus + Istio metrics, and 𝗵𝗮𝗻𝗱𝗹𝗲𝗱 𝗜𝗻𝗰𝗶𝗱𝗲𝗻𝘁 𝗿𝗲𝘀𝗽𝗼𝗻𝘀𝗲 𝘄𝗵𝗲𝗻𝗲𝘃𝗲𝗿 𝗲𝗿𝗿𝗼𝗿 𝗼𝗿 𝗹𝗮𝘁𝗲𝗻𝗰𝘆 𝗿𝗮𝘁𝗲𝘀 𝘀𝗽𝗶𝗸𝗲𝗱 𝘂𝘀𝗶𝗻𝗴 𝗣𝗮𝗴𝗲𝗿𝗗𝘂𝘁𝘆
+- 𝗖𝗿𝗲𝗮𝘁𝗲𝗱 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 𝗟𝗲𝘃𝗲𝗹 𝗢𝗯𝗷𝗲𝗰𝘁𝗶𝘃𝗲𝘀 (𝗦𝗟𝗢𝘀) 𝗮𝗻𝗱 𝗘𝗿𝗿𝗼𝗿 𝗕𝘂𝗱𝗴𝗲𝘁 𝗳𝗼𝗿 𝗰𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀 (𝟵𝟵.𝟱% 𝗮𝘃𝗮𝗶𝗹𝗮𝗯𝗶𝗹𝗶𝘁𝘆 𝗮𝗻𝗱 𝗹𝗮𝘁𝗲𝗻𝗰𝘆). Monitored their SLIs using Prometheus + Istio metrics, and 𝗵𝗮𝗻𝗱𝗹𝗲𝗱 𝗜𝗻𝗰𝗶𝗱𝗲𝗻𝘁 𝗿𝗲𝘀𝗽𝗼𝗻𝘀𝗲 𝘄𝗵𝗲𝗻𝗲𝘃𝗲𝗿 𝗲𝗿𝗿𝗼𝗿 𝗼𝗿 𝗹𝗮𝘁𝗲𝗻𝗰𝘆 𝗿𝗮𝘁𝗲𝘀 𝘀𝗽𝗶𝗸𝗲𝗱 𝘂𝘀𝗶𝗻𝗴 𝗣𝗮𝗴𝗲𝗿𝗗𝘂𝘁𝘆
 
 
 You can learn more about these projects, my thought processes, the challenges encountered, etc, from their case studies in my LinkedIn Experience and Projects section
