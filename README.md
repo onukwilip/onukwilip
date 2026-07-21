@@ -28,6 +28,10 @@ I've built systems handling millions of requests daily at 99.99%+ availability, 
 
 - Set up a NetBird VPN with routing peers and VPC network routes, 𝗴𝗶𝘃𝗶𝗻𝗴 𝗿𝗲𝗺𝗼𝘁𝗲 𝘁𝗲𝗮𝗺 𝗺𝗲𝗺𝗯𝗲𝗿𝘀 𝗽𝗿𝗶𝘃𝗮𝘁𝗲, 𝘀𝗲𝗰𝘂𝗿𝗲 𝗮𝗰𝗰𝗲𝘀𝘀 𝘁𝗼 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝗹 𝗿𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀 (GKE, databases, etc) with 𝗻𝗼 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝗹 𝗿𝗲𝘀𝗼𝘂𝗿𝗰𝗲 𝗲𝘅𝗽𝗼𝘀𝗲𝗱 𝘁𝗼 𝘁𝗵𝗲 𝗽𝘂𝗯𝗹𝗶𝗰 𝗶𝗻𝘁𝗲𝗿𝗻𝗲𝘁
 
+[SITE RELIABILITY ENGINEERING (SRE)]
+
+  • 𝗖𝗿𝗲𝗮𝘁𝗲𝗱 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 𝗟𝗲𝘃𝗲𝗹 𝗢𝗯𝗷𝗲𝗰𝘁𝗶𝘃𝗲𝘀 (𝗦𝗟𝗢𝘀) 𝗮𝗻𝗱 𝗘𝗿𝗿𝗼𝗿 𝗕𝘂𝗱𝗴𝗲𝘁 𝗳𝗼𝗿 𝗰𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀 (𝟵𝟵.𝟱% 𝗮𝘃𝗮𝗶𝗹𝗮𝗯𝗶𝗹𝗶𝘁𝘆 𝗮𝗻𝗱 𝗹𝗮𝘁𝗲𝗻𝗰𝘆). Monitored their SLIs using Prometheus + Istio metrics, and 𝗵𝗮𝗻𝗱𝗹𝗲𝗱 𝗜𝗻𝗰𝗶𝗱𝗲𝗻𝘁 𝗿𝗲𝘀𝗽𝗼𝗻𝘀𝗲 𝘄𝗵𝗲𝗻𝗲𝘃𝗲𝗿 𝗲𝗿𝗿𝗼𝗿 𝗼𝗿 𝗹𝗮𝘁𝗲𝗻𝗰𝘆 𝗿𝗮𝘁𝗲𝘀 𝘀𝗽𝗶𝗸𝗲𝗱 𝘂𝘀𝗶𝗻𝗴 𝗣𝗮𝗴𝗲𝗿𝗗𝘂𝘁𝘆
+
 
 You can learn more about these projects, my thought processes, the challenges encountered, etc, from their case studies in my LinkedIn Experience and Projects section
 - [Projects Case Studies](https://www.linkedin.com/in/prince-onukwili-a82143233/details/projects/)
