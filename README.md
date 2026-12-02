@@ -2,7 +2,7 @@
 
 I'm a 2x Kubernetes-certified (CKA + KCNA), Google, AWS, & Azure-certified DevOps, Cloud Platform, and Site Reliability Engineer with over 5+ years of experience.
 
-## HERE ARE KEY MILESTONES FROM PREVIOUS ROLES
+### HERE ARE KEY MILESTONES FROM PREVIOUS ROLES
 
   • Engineered 𝗕𝗹𝗼𝗰𝗸𝗰𝗵𝗮𝗶𝗻 𝗦𝗰𝗮𝗻 𝗶𝗻𝗳𝗿𝗮𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲 𝗼𝗻 𝗞𝘂𝗯𝗲𝗿𝗻𝗲𝘁𝗲𝘀 𝘄𝗵𝗶𝗰𝗵 𝗽𝗿𝗼𝗰𝗲𝘀𝘀𝗲𝗱 ~𝟱+ 𝗠𝗜𝗟𝗟𝗜𝗢𝗡 𝗘𝘁𝗵𝗲𝗿𝗲𝘂𝗺 𝘁𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻𝘀 / 𝗵𝗼𝘂𝗿 from self-hosted RCP nodes to our CockroachDB cluster, for our Chain Scan endpoint.
 
