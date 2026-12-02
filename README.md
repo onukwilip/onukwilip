@@ -16,6 +16,7 @@ I'm a 2x Kubernetes-certified (CKA + KCNA), Google, AWS, & Azure-certified DevOp
 
   • Set up a NetBird VPN with routing peers and VPC network routes, 𝗴𝗶𝘃𝗶𝗻𝗴 𝗿𝗲𝗺𝗼𝘁𝗲 𝘁𝗲𝗮𝗺 𝗺𝗲𝗺𝗯𝗲𝗿𝘀 𝗽𝗿𝗶𝘃𝗮𝘁𝗲, 𝘀𝗲𝗰𝘂𝗿𝗲 𝗮𝗰𝗰𝗲𝘀𝘀 𝘁𝗼 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝗹 𝗿𝗲𝘀𝗼𝘂𝗿𝗰𝗲𝘀 (GKE, databases, etc) with 𝗻𝗼 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝗹 𝗿𝗲𝘀𝗼𝘂𝗿𝗰𝗲 𝗲𝘅𝗽𝗼𝘀𝗲𝗱 𝘁𝗼 𝘁𝗵𝗲 𝗽𝘂𝗯𝗹𝗶𝗰 𝗶𝗻𝘁𝗲𝗿𝗻𝗲𝘁
 
+---
 
 You can learn more about these projects, my thought processes, the challenges encountered, etc, from their case studies in my LinkedIn Experience and Projects section
 - [Projects Case Studies](https://www.linkedin.com/in/prince-onukwili-a82143233/details/projects/)
